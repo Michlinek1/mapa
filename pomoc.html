@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.4.0/jspdf.umd.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <script defer src="script.js"></script>
+    <script defer src="faq.js"></script>
+    <link rel='stylesheet' href='style.css'>
+    <link rel='stylesheet' href='faq.css'>
+    <title>Pomoc</title>
+</head>
+<body>
+    <header>
+        <div class='ustawienia'>
+            <h1 id='wieksza' style="cursor: pointer;">T+</h1>
+            <h1 id='mniejsza' style="cursor: pointer;">T-</h1>
+        </div>
+        <div class="sidebar" id="sidebar">
+            <div class="lista">
+                <label for="imie">Imie *</label>
+                <input type="text" id="imie"><br><br>
+                <label for="nazwisko">Nazwisko *</label>
+                <input type="text" id="nazwisko"><br><br>
+                <input type="submit" value="Zapisz" id="przycisk">
+            </div>
+        </div>
+    </header>
+    <div class='rzeczy'>
+        <h1><a href = "index.html">Kup Bilet</a></h1>
+        <h1>Pomoc</h1>
+        <h1><a href = "taryfa.html">Taryfa</a></h1>
+        <h1><a href = "kontakt.html">Kontakt</a></h1>
+    </div>
+
+    <div class="faq">
+        <div class="faq-item">
+            <p class="faq-pytanie">Jak kupić bilet?</p>
+            <div class="faq-odpowiedz">
+                Aby kupić bilet należy przejść na stronę główną i wybrać interesującą trasę. Następnie należy wybrać interesujący nas przystanek początkowy i końcowy.
+                Po wybraniu przystanków należy wybrać ilość biletów oraz rodzaj biletu. Po wybraniu biletów należy kliknąć przycisk "Kup bilet".
+                Następnie należy podać swoje dane oraz wybrać formę płatności. Po zatwierdzeniu płatności bilet zostanie wysłany na podany adres e-mail.
+            </div>
+        </div>
+        <div class="faq-item">
+            <p class="faq-pytanie">Czy trzeba się logować?</p>
+            <div class="faq-odpowiedz">
+                Nie, nie trzeba się logować. Wystarczy podać swoje dane podczas zakupu biletu.
+            </div>
+        </div>
+        <div class="faq-item">
+            <p class="faq-pytanie">Jakie są formy płatności?</p>
+            <div class="faq-odpowiedz">
+                Możliwe formy płatności to: karta płatnicza, przelew bankowy, blik.
+            </div>
+        </div>
+        <div class="faq-item">
+            <p class="faq-pytanie">Czy można zwrócić bilet?</p>
+            <div class="faq-odpowiedz">
+                Niestety nie ma możliwości zwrotu biletu.
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

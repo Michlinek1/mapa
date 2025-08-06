@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.4.0/jspdf.umd.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+    <script defer src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+    <script defer src="script.js"></script>
+    <script defer src="map.js"></script>
+    <link rel='stylesheet' href='style.css'>
+    <link rel ='stylesheet' href = 'taryfa.css'>
+    <title>Bilety</title>
+    <style>
+    #map {
+      height: 500px;
+      width: 100%;
+    }
+    </style>
+</head>
+<body>
+    <header>
+        <div class='ustawienia'>
+            <h1 id='wieksza' style="cursor: pointer;">T+</h1>
+            <h1 id='mniejsza' style="cursor: pointer;">T-</h1>
+        </div>
+        <div class="sidebar" id="sidebar">
+            <div class="lista">
+                <h1 id = 'koszyk-lista'>Koszyk jest pusty!</h1>
+                <label for="imie">Imie *</label>
+                <input type="text" id="imie"><br><br>
+                <label for="nazwisko">Nazwisko *</label>
+                <input type="text" id="nazwisko"><br><br>
+                <input type="submit" value="Zapisz" id="przycisk">
+            </div>
+        </div>
+    </header>
+    <div class='rzeczy'>
+        <h1><a href = "index.html">Kup Bilet</a></h1>
+        <h1><a href = "pomoc.html">Pomoc</a></h1>
+        <h1><a href = "taryfa.html">Taryfa</a></h1>
+        <h1><a href = "kontakt.html">Kontakt</a></h1>
+    </div>
+    <div id = "map">   
+    </div>
+    <div id = "opis">
+        <h1>Taryfa 1: Czerwone kolo</h1>
+        <p>W tej taryfie znajdują się bilety na przejazd w obrębie miasta. Bilet ten jest ważny przez 20 minut od momentu skasowania.</p>
+        <h1>Taryfa 2: Niebieskie kolo</h1>
+        <p>W tej taryfie znajdują się bilety na przejazd poza miasto. Bilet ten jest ważny przez 75 minut od momentu skasowania.</p>
+        <h1>Taryfa 3: Zielone kolo</h1>
+        <p>W tej taryfie znajdują się bilety na przejazd do pobliskich miejscowości. Bilet ten jest ważny przez 90 minut od momentu skasowania.</p>
+    </div>
+
+        
+</body>
+</html>

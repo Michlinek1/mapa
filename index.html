@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.4.0/jspdf.umd.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+    <script defer src="script.js"></script>
+    <link rel='stylesheet' href='style.css'>
+    <title>Bilety</title>
+</head>
+<body>
+    <header>
+        <div class='ustawienia'>
+            <h1 id='wieksza' style="cursor: pointer;">T+</h1>
+            <h1 id='mniejsza' style="cursor: pointer;">T-</h1>
+        </div>
+        <div class="sidebar" id="sidebar">
+            <div class="lista">
+                <h1 id = 'koszyk-lista'>Koszyk jest pusty!</h1>
+                <label for="imie">Imie *</label>
+                <input type="text" id="imie"><br><br>
+                <label for="nazwisko">Nazwisko *</label>
+                <input type="text" id="nazwisko"><br><br>
+                <input type="submit" value="Zapisz" id="przycisk">
+            </div>
+        </div>
+    </header>
+    <div class='rzeczy'>
+        <h1>Kup Bilet</h1>
+        <h1><a href = "pomoc.html">Pomoc</a></h1>
+        <h1><a href = "taryfa.html">Taryfa</a></h1>
+        <h1><a href = "kontakt.html">Kontakt</a></h1>
+        <button class="toggle-btn" id="toggleSidebar"><i class="fa fa-shopping-cart"></i></button>
+    </div>
+    <div class="bilety">
+        <div class = "bilety-minutowe">
+            <button class="ticket-btn" id="dwadziescia" value="dwadzi" >20 minutowy</button>
+            <button class="ticket-btn" id="siedemdziesiat-piec" value="siedemdzi">75 minutowy</button>
+            <button class="ticket-btn" id="dziewiedziesiat" value="dziewie">90 minutowy</button>
+        </div>
+        <div class ="bilety-typ">
+            <div class = "bilety-typ-dwadzi" style="display: none;">
+                <button class="ticket-btn " id="uczniowski" value="uczniowski 1.70" >Uczniowski 1.70</button>
+                <button class="ticket-btn " id="studenki" value="studencki 1.60">Studencki 1.60</button>
+                <button class="ticket-btn " id="normalny" value="normalny 2.20">Normalny 2.20</button>
+            </div>
+            <div class = "bilety-typ-siedemdzi" style="display: none;">
+                <button class="ticket-btn " id="uczniowski" value="uczniowski 2.20" >Uczniowski 2.20</button>
+                <button class="ticket-btn " id="studenki" value="studencki 2.10">Studencki 2.10</button>
+                <button class="ticket-btn " id="normalny" value="normalny 3 ">Normalny 3</button>
+            </div>
+            <div class = "bilety-typ-dziewie" style="display: none;">
+                <button class="ticket-btn " id="uczniowski" value="uczniowski 3.40" >Uczniowski 3.40</button>
+                <button class="ticket-btn " id="studenki" value="studencki 3.30">Studencki 3.30</button>
+                <button class="ticket-btn " id="normalny" value="normalny 4.40">Normalny 4.40</button>
+            </div>
+        </div>
+        
+
+        <div class="popup success" id="popup-dodany" style="display: none;">
+            <div class="icon">
+                <i class="fa fa-check-circle"></i>
+            </div>
+            <h1>Bilet dodany do koszyka!</h1>
+        </div>
+        
+        <div class="popup error" id="popup-error" style="display: none;">
+            <div class="icon">
+                <i class="fa fa-times-circle"></i>
+            </div>
+            <h1>Błąd, musisz wybrać bilet!</h1>
+        </div>
+        <div class="popup error" id="popup-error-name" style="display: none;">
+            <div class="icon">
+                <i class="fa fa-times-circle"></i>
+            </div>
+            <h1>Błąd, musisz wpisać swoje dane!</h1>
+        </div>
+</body>
+</html>
